@@ -1,16 +1,16 @@
 cask "trackko" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.0.1"
-  sha256 arm:   "32c1d92000825a4c8a230bb389cc735cbb0f23c14ba5adbd1a5ff7846d211855",
-         intel: "d4d3fe6b87d048ff5074a5fa416945eff2408d99c22bcab52ad582372cbdfe8e"
+  version "0.0.2"
+  sha256 arm:   "5340d41b7584a7484849044022fd71724b2722e47db2a999604e2214879f63f7",
+         intel: "06f5498373b75f75e44801f52cd909678c63e7110c4db9c23cbe35326db20823"
 
   url "https://github.com/shiv122/trackko-release/releases/download/v#{version}/Trackko_#{version}_#{arch}.dmg"
   name "Trackko"
-  desc "Employee time tracking with activity insights and screenshots"
-  homepage "https://trackko-backend.kloudspin.com"
+  desc "Time tracking and activity insights"
+  homepage "https://github.com/shiv122/trackko-release"
 
-  depends_on macos: ">= :catalina"
+  depends_on macos: :catalina
 
   app "Trackko.app"
 
