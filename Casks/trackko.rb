@@ -1,9 +1,9 @@
 cask "trackko" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.0.2"
-  sha256 arm:   "5340d41b7584a7484849044022fd71724b2722e47db2a999604e2214879f63f7",
-         intel: "06f5498373b75f75e44801f52cd909678c63e7110c4db9c23cbe35326db20823"
+  version "0.0.3"
+  sha256 arm:   "ea709f9b0aa9e6b217c6234fd1f697752d5ccf357999332464989a886517cf38",
+         intel: "a031c357e60cab7d90f96ec1989f2d896940cd586be08f47deb7e493888b570e"
 
   url "https://github.com/shiv122/trackko-release/releases/download/v#{version}/Trackko_#{version}_#{arch}.dmg"
   name "Trackko"
